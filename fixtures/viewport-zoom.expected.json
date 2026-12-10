@@ -1,0 +1,3 @@
+[
+  { "ruleId": "meta-viewport", "selector": "meta[name=\"viewport\"]" }
+]

@@ -1,0 +1,7 @@
+[
+  { "ruleId": "aria-ref", "selector": "#orphan-label" },
+  { "ruleId": "form-label", "selector": "#country" },
+  { "ruleId": "form-label", "selector": "#email" },
+  { "ruleId": "form-label", "selector": "#notes" },
+  { "ruleId": "form-label", "selector": "#phone" }
+]

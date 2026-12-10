@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Audit output (reports hold full local file paths)
+reports/
+
+# Test and coverage output
+coverage/
+test-results/
+playwright-report/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local settings and secrets
+.env
+.env.*
+
+# Editors and macOS
+.vscode/
+.idea/
+.DS_Store

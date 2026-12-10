@@ -1,0 +1,8 @@
+[
+  { "ruleId": "autocomplete-valid", "selector": "#ac-typo" },
+  { "ruleId": "autocomplete-valid", "selector": "#ac-contact" },
+  { "ruleId": "autocomplete-valid", "selector": "#ac-order" },
+  { "ruleId": "aria-ref", "selector": "#ac-desc" },
+  { "ruleId": "aria-ref", "selector": "#bad-for" },
+  { "ruleId": "aria-ref", "selector": "#pin" }
+]

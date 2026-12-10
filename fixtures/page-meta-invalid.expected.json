@@ -1,0 +1,4 @@
+[
+  { "ruleId": "page-title", "selector": "html" },
+  { "ruleId": "page-lang", "selector": "html" }
+]

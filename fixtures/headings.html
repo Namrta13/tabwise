@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fixture: heading structure</title>
+</head>
+<body>
+  <h1>Riverside Book Club handbook</h1>
+  <h2>Meetings</h2>
+  <!-- Problem: skips from 2 to 4 -->
+  <h4 id="jump-to-4">Where we meet</h4>
+  <!-- Fine: going back up -->
+  <h3>Snacks</h3>
+  <!-- Problem: skips from 3 to 5 with aria-level -->
+  <div id="aria-jump" role="heading" aria-level="5">Allergies</div>
+  <!-- Fine: back up to 2 -->
+  <h2>Reading list</h2>
+  <!-- Problem: empty heading -->
+  <h3 id="empty-h3"></h3>
+  <!-- Problem: a heading whose only content is hidden is empty too -->
+  <h3 id="hidden-content-h3"><span aria-hidden="true">***</span></h3>
+  <!-- Fine: a heading named by an image -->
+  <h3><img src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2260%22 height=%2216%22/%3E" alt="Members' picks"></h3>
+  <!-- Fine: hidden headings don't count, even empty ones -->
+  <h6 style="display:none"></h6>
+  <h3>Past books</h3>
+</body>
+</html>

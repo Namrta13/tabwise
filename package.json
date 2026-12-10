@@ -1,0 +1,32 @@
+{
+  "name": "tabwise",
+  "version": "0.1.0",
+  "description": "Accessibility audit engine that loads a page in Chrome and checks it against WCAG 2.2",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "tabwise": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && cp src/collect.browser.js dist/",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "audit": "tsx src/cli.ts audit"
+  },
+  "dependencies": {
+    "playwright": "^1.65.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

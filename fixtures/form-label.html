@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fixture: form labels</title>
+</head>
+<body>
+  <h1>Book a plant care visit</h1>
+  <form>
+    <!-- Problems -->
+    <input id="email" type="email">
+    <select id="country"><option>India</option><option>Nepal</option></select>
+    <textarea id="notes"></textarea>
+    <label id="orphan-label" for="does-not-exist">Orphan label</label>
+    <input id="phone" type="tel">
+
+    <!-- Fine -->
+    <label for="name">Full name</label> <input id="name" type="text">
+    <label>City <input id="city" type="text"></label>
+    <input id="search" type="search" aria-label="Search plants">
+    <span id="date-label">Visit date</span> <input id="date" type="date" aria-labelledby="date-label">
+    <input id="pin" type="text" placeholder="PIN code">
+    <input id="agree" type="checkbox" title="I agree to the visit terms">
+    <input id="token" type="hidden" value="made-up-123">
+    <input id="gone" type="text" style="display:none">
+    <input id="send" type="submit" value="Book visit">
+    <button id="reset" type="reset">Clear</button>
+  </form>
+</body>
+</html>

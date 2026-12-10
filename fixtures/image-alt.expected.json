@@ -1,0 +1,5 @@
+[
+  { "ruleId": "image-alt", "selector": "#chart" },
+  { "ruleId": "image-alt", "selector": "#go" },
+  { "ruleId": "image-alt", "selector": "#logo" }
+]

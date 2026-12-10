@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fixture: autocomplete and id references</title>
+</head>
+<body>
+  <h1>Club membership form</h1>
+  <form>
+    <!-- Problems: autocomplete values that aren't valid -->
+    <label for="ac-typo">Email</label> <input id="ac-typo" type="email" autocomplete="mail">
+    <label for="ac-contact">Full name</label> <input id="ac-contact" type="text" autocomplete="work name">
+    <label for="ac-order">Work email</label> <input id="ac-order" type="email" autocomplete="email work">
+
+    <!-- Problems: id references to nothing -->
+    <label for="ac-desc">Nickname</label>
+    <input id="ac-desc" type="text" aria-describedby="nickname-help-missing">
+    <label id="bad-for" for="no-such-field">Favourite genre</label>
+    <label for="pin">PIN</label> <input id="pin" type="text" aria-labelledby="ghost-label">
+
+    <!-- Fine -->
+    <label for="ok-street">Street</label> <input id="ok-street" type="text" autocomplete="shipping street-address">
+    <label for="ok-postal">Postal code</label> <input id="ok-postal" type="text" autocomplete="section-home billing postal-code">
+    <label for="ok-work-email">Office email</label> <input id="ok-work-email" type="email" autocomplete="work email">
+    <label for="ok-user">Username</label> <input id="ok-user" type="text" autocomplete="username webauthn">
+    <label for="ok-pass">New password</label> <input id="ok-pass" type="password" autocomplete="new-password">
+    <label for="ok-off">Club code</label> <input id="ok-off" type="text" autocomplete="off">
+    <label for="ok-help">Phone</label> <input id="ok-help" type="tel" autocomplete="mobile tel" aria-describedby="phone-help">
+    <p id="phone-help">We only call about meetings.</p>
+    <button type="submit">Join</button>
+  </form>
+</body>
+</html>

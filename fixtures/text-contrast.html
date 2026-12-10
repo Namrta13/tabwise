@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fixture: text contrast on plain backgrounds</title>
+  <style>
+    body { font: 16px/1.5 Arial, sans-serif; color: #1a1a1a; background: #ffffff; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; color: #cccccc; }
+  </style>
+</head>
+<body>
+  <h1>Monsoon sale</h1>
+
+  <!-- Problems -->
+  <p id="faint" style="color:#999999">Free delivery on orders above 999 rupees.</p>
+  <p id="edge-fail" style="color:#777777">Offer ends on Sunday.</p>
+  <div style="background:#eeeeee"><span id="grey-on-grey" style="color:#777777">Terms apply.</span></div>
+  <p id="see-through" style="color:rgba(0, 0, 0, 0.3)">Prices include tax.</p>
+  <p id="large-bold-fail" style="font-size:19px;font-weight:700;color:#aaaaaa">Members save more</p>
+  <div style="background:rgba(0, 0, 128, 0.5)"><span id="layered" style="color:#555555">Ask our gardeners.</span></div>
+
+  <!-- Fine -->
+  <p id="edge-pass" style="color:#767676">Edge pass at 4.54 to 1.</p>
+  <h2 id="large-pass" style="font-size:24px;color:#888888">Large text at 3.54 to 1</h2>
+  <div style="background:#1a237e"><p id="light-on-dark" style="color:#ffffff">White on navy.</p></div>
+  <div style="background:linear-gradient(90deg, #ffffff, #000000)"><p id="gradient" style="color:#777777">Gradient: milestone 2.</p></div>
+  <p id="shadow" style="color:#bbbbbb;text-shadow:0 0 2px #000000">Shadowed text: milestone 2.</p>
+  <span class="sr-only" id="hidden-help">Only for screen readers.</span>
+  <button id="disabled-btn" disabled style="color:#bbbbbb;background:#f5f5f5">Sold out</button>
+  <p id="not-shown" style="display:none;color:#eeeeee">Hidden text.</p>
+</body>
+</html>

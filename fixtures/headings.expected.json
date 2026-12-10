@@ -1,0 +1,6 @@
+[
+  { "ruleId": "heading-order", "selector": "#jump-to-4" },
+  { "ruleId": "heading-order", "selector": "#aria-jump" },
+  { "ruleId": "empty-heading", "selector": "#empty-h3" },
+  { "ruleId": "empty-heading", "selector": "#hidden-content-h3" }
+]

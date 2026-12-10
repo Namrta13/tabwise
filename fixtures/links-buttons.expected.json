@@ -1,0 +1,8 @@
+[
+  { "ruleId": "link-name", "selector": "#icon-link" },
+  { "ruleId": "link-name", "selector": "#empty-link" },
+  { "ruleId": "link-name", "selector": "#decorative-img-link" },
+  { "ruleId": "button-name", "selector": "#icon-button" },
+  { "ruleId": "button-name", "selector": "#empty-input-button" },
+  { "ruleId": "button-name", "selector": "#div-button" }
+]

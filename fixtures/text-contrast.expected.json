@@ -1,0 +1,8 @@
+[
+  { "ruleId": "text-contrast", "selector": "#edge-fail" },
+  { "ruleId": "text-contrast", "selector": "#faint" },
+  { "ruleId": "text-contrast", "selector": "#grey-on-grey" },
+  { "ruleId": "text-contrast", "selector": "#large-bold-fail" },
+  { "ruleId": "text-contrast", "selector": "#layered" },
+  { "ruleId": "text-contrast", "selector": "#see-through" }
+]

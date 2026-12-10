@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fixture: link and button names</title>
+</head>
+<body>
+  <h1>Riverside Book Club</h1>
+  <nav>
+    <!-- Problems -->
+    <a id="icon-link" href="/cart"><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6"></circle></svg></a>
+    <a id="empty-link" href="/next"></a>
+    <a id="decorative-img-link" href="/home"><img src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2216%22 height=%2216%22/%3E" alt=""></a>
+
+    <!-- Fine -->
+    <a id="text-link" href="/events">Upcoming meetings</a>
+    <a id="img-link" href="/"><img src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2216%22 height=%2216%22/%3E" alt="Home"></a>
+    <a id="aria-link" href="/search" aria-label="Search the catalogue"><svg width="16" height="16" aria-hidden="true"><rect width="16" height="16"></rect></svg></a>
+    <a id="svg-title-link" href="/help"><svg width="16" height="16"><title>Help</title><rect width="16" height="16"></rect></svg></a>
+    <a id="no-href">Not a link without href</a>
+    <a id="hidden-link" href="/old" style="display:none"></a>
+  </nav>
+
+  <main>
+    <!-- Problems -->
+    <button id="icon-button"><svg width="16" height="16" aria-hidden="true"><path d="M2 2h12v12H2z"></path></svg></button>
+    <input id="empty-input-button" type="button">
+    <div id="div-button" role="button" tabindex="0" style="width:24px;height:24px;background:#d0d0d0"></div>
+
+    <!-- Fine -->
+    <button id="text-button">Join the club</button>
+    <button id="aria-button" aria-label="Close"><svg width="16" height="16" aria-hidden="true"><path d="M2 2l12 12"></path></svg></button>
+    <input id="default-submit" type="submit">
+    <input id="valued-button" type="button" value="Show more">
+    <span id="label-text">Next page</span>
+    <button id="labelled-button" aria-labelledby="label-text"><span aria-hidden="true">&rarr;</span></button>
+    <div id="text-div-button" role="button" tabindex="0">Remind me</div>
+  </main>
+</body>
+</html>
